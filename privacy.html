@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Privacy Policy — AI Photo</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 760px; margin: 0 auto; padding: 32px 20px 80px; color: #1c1c1e; background: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) { body { color: #e6e6e6; background: #0f0f10; } a { color: #4ea1ff; } }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 34px 0 8px; }
+  .meta { color: #888; font-size: 14px; margin-bottom: 8px; }
+  .lead { background: rgba(127,127,127,.08); border-radius: 12px; padding: 14px 16px; font-size: 15px; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  a { color: #0a66ff; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 14px; }
+  th, td { border: 1px solid rgba(127,127,127,.3); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: rgba(127,127,127,.1); }
+  footer { margin-top: 48px; font-size: 13px; color: #888; border-top: 1px solid rgba(127,127,127,.2); padding-top: 16px; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="meta">App: <strong>AI Photo</strong> &middot; Data controller: <strong>Tilek Koszhanov</strong> (individual developer)<br>
+Last updated: <strong>4 July 2026</strong></p>
+
+<p class="lead">AI Photo lets you generate photos of yourself in curated scenes using AI face-swap technology. This policy explains exactly what data the App processes, why, and who it is shared with. The most important fact: the selfies you submit are processed only in transit, to produce your result — we do not store them on our servers.</p>
+
+<h2>1. Who we are</h2>
+<p>The App is provided by Tilek Koszhanov, an individual developer ("we", "us"). For any privacy question or request, contact <a href="mailto:koszhanov.tilek@icloud.com">koszhanov.tilek@icloud.com</a>.</p>
+
+<h2>2. What we process, and why</h2>
+<table>
+  <tr><th>Data</th><th>Purpose</th><th>Stored by us?</th></tr>
+  <tr>
+    <td><strong>Selfies you submit</strong> (1–3 photos, taken in-app or chosen from your library)</td>
+    <td>To generate a photo of you in the scene you selected</td>
+    <td><strong>No</strong> — processed in transit only (in server memory), deleted right after generation; never written to disk</td>
+  </tr>
+  <tr>
+    <td><strong>Generated result photo</strong></td>
+    <td>To return your finished photo to your device so you can save or share it</td>
+    <td>Held in server memory for a short time (currently up to 10 minutes) so your device can retrieve it, then discarded; not persisted in any database</td>
+  </tr>
+  <tr>
+    <td><strong>Sign in with Apple identifier, name and email</strong> (or Apple's private relay email, if you choose to hide your email)</td>
+    <td>To create and secure your account</td>
+    <td>Yes — held by our authentication provider (Supabase) for as long as your account exists</td>
+  </tr>
+  <tr>
+    <td><strong>Gender preference</strong> (which catalog you see)</td>
+    <td>To show the matching version of each scene</td>
+    <td>Yes — held with your account until you change it or delete your account</td>
+  </tr>
+  <tr>
+    <td><strong>Credit balance and purchase history</strong></td>
+    <td>To track how many photos you can generate and reflect your purchases</td>
+    <td>Yes — held with your account; purchases themselves are processed by Apple and RevenueCat, we only store the resulting credit balance</td>
+  </tr>
+  <tr>
+    <td><strong>Subscription identifier</strong> (a RevenueCat app user ID)</td>
+    <td>To verify an active subscription and grant credits</td>
+    <td>Handled by RevenueCat; we do not see your payment details</td>
+  </tr>
+</table>
+<p>We do <strong>not</strong> use your photos for advertising, and we do not sell your data. We do not use geolocation.</p>
+
+<h2>3. How photo generation works (data flow)</h2>
+<p>When you submit selfies, they are sent over an encrypted (HTTPS) connection to our backend, which briefly holds them in memory while it: (a) runs a safety check (Section 4), (b) sends them to our <strong>face-processing provider</strong> to generate your photo in the selected scene, and (c) returns the result to your device. Your selfies are <strong>never written to disk</strong> and are discarded from memory immediately after this process completes or fails. As of the date above, our processing providers state that data submitted via their paid APIs is not used to train their models by default; please also review their own policies, as we do not control these third parties:</p>
+<ul>
+  <li>fal.ai (face-processing infrastructure): <a href="https://fal.ai/privacy-policy">fal.ai/privacy-policy</a></li>
+  <li>Google (content-safety classification, Section 4): <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+</ul>
+
+<h2>4. Content safety check</h2>
+<p>Before generating your photo, we run an automated check on your submitted selfies to screen for content involving a minor, nudity/sexual content, or more than one person in a single photo. Photos that fail this check are rejected and are not used to generate anything; any credit charge for a rejected submission is refunded automatically. This check is required because our Terms of Use only permit photos of yourself, and you must be 18 or older to use this feature — see our <a href="terms.html">Terms of Use</a>.</p>
+
+<h2>5. Template scenes</h2>
+<p>The scenes you can generate yourself into (the "templates") are our own stock imagery, stored in our database and not linked to any real third party. Templates are not personal data about you.</p>
+
+<h2>6. Marking of AI-generated content</h2>
+<p>Photos you generate are AI-generated composites. When you share a photo from the App, we may include a visible "Created with AI" indicator and embed content-provenance metadata (such as C2PA) identifying it as AI-generated, in line with applicable AI-transparency rules (for example, the EU AI Act).</p>
+
+<h2>7. Subscriptions and payments</h2>
+<p>Purchases are processed by <strong>Apple</strong>; we never receive your card or payment details. Subscription status is managed through <strong>RevenueCat</strong>. See <a href="https://www.revenuecat.com/privacy/">RevenueCat's privacy policy</a> and <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
+
+<h2>8. Who we share data with</h2>
+<p>We share data only with the service providers needed to run the App: our face-processing provider (currently fal.ai) and Google (content-safety classification) to generate and screen your photos; Supabase as our authentication, database and file-storage infrastructure; and Apple and RevenueCat for sign-in and subscriptions. We do <strong>not sell</strong> personal data and do not share it for advertising. We may disclose data if required by law or to protect our rights.</p>
+
+<h2>9. International transfers</h2>
+<p>Our providers may process data on servers located outside your country, including the United States. Where required, such transfers rely on appropriate safeguards (for example, the providers' standard contractual clauses).</p>
+
+<h2>10. Retention</h2>
+<p>We do not retain your submitted selfies at all. Generated photos are held in server memory only long enough for your device to retrieve them (currently up to 10 minutes), then discarded — saving a photo to your own device library or deleting it afterwards is entirely up to you. Account data (Sign in with Apple identifier, gender preference, credit balance) is retained while your account exists and deleted, or anonymized, if you delete your account.</p>
+
+<h2>11. Legal bases (EEA/UK users)</h2>
+<p>Where the GDPR or UK GDPR applies, we process data to <strong>perform our contract</strong> with you (generating your photos and managing your account and subscription), based on your <strong>consent</strong> to submit and process your photos (given in the App before first use and withdrawable by not using the feature or deleting your account), and based on our <strong>legitimate interests</strong> in preventing abuse and keeping the service reliable and safe.</p>
+
+<h2>12. Your rights</h2>
+<p>Depending on where you live, you may have rights to access, correct, delete, or restrict processing of your personal data, to object, to portability, and to lodge a complaint with a supervisory authority. You can delete your account and associated data at any time from Profile → Delete account in the App. For other requests, contact us at the email above and we will respond as required by law. California residents: we do not "sell" or "share" personal information as defined by the CCPA/CPRA.</p>
+
+<h2>13. Security</h2>
+<p>Data in transit is protected with encryption (HTTPS/TLS). Selfies are processed only in server memory and are never written to disk on our infrastructure. We minimise what we collect and store. No method of transmission or storage is completely secure, so we cannot guarantee absolute security.</p>
+
+<h2>14. Children</h2>
+<p>The App is not directed to children and requires you to be 18 or older to submit photos and generate results (see Section 4 and our Terms of Use). We do not knowingly collect data from children. If you believe a child has provided us data, contact us and we will delete it.</p>
+
+<h2>15. Changes to this policy</h2>
+<p>We may update this policy from time to time. The "Last updated" date reflects the current version, and material changes will be shown in the App or on this page.</p>
+
+<h2>16. Contact</h2>
+<p>Tilek Koszhanov — <a href="mailto:koszhanov.tilek@icloud.com">koszhanov.tilek@icloud.com</a></p>
+
+<footer>
+  <p><a href="terms.html">Terms of Use</a> &middot; <a href="index.html">Home</a></p>
+  <p>&copy; 2026 Tilek Koszhanov. AI Photo.</p>
+</footer>
+
+</body>
+</html>
